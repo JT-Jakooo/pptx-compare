@@ -1,0 +1,392 @@
+{
+  "baseline": {
+    "file": "baseline_native.pptx",
+    "mode": "原生可编辑型",
+    "slides": 8,
+    "stats": {
+      "total_shapes": 58,
+      "avg_shapes_per_slide": 7.2,
+      "total_text_chars": 353,
+      "native_editable_pages": 8,
+      "full_image_pages": 0,
+      "mixed_pages": 0,
+      "palette_top": [
+        {
+          "color": "#F6F3EC",
+          "count": 13
+        },
+        {
+          "color": "#6B747C",
+          "count": 9
+        },
+        {
+          "color": "#1F2A33",
+          "count": 2
+        },
+        {
+          "color": "#178C8C",
+          "count": 1
+        }
+      ],
+      "typefaces_top": [
+        {
+          "font": "Microsoft YaHei",
+          "count": 40
+        }
+      ],
+      "font_sizes_top": [
+        {
+          "pt": 16.0,
+          "count": 12
+        },
+        {
+          "pt": 20.0,
+          "count": 8
+        },
+        {
+          "pt": 22.0,
+          "count": 7
+        },
+        {
+          "pt": 32.0,
+          "count": 6
+        },
+        {
+          "pt": 15.0,
+          "count": 4
+        },
+        {
+          "pt": 44.0,
+          "count": 1
+        },
+        {
+          "pt": 40.0,
+          "count": 1
+        },
+        {
+          "pt": 18.0,
+          "count": 1
+        }
+      ],
+      "chart_types": {
+        "barChart": 1
+      },
+      "total_tables": 1,
+      "total_pictures": 0
+    }
+  },
+  "target": {
+    "file": "target_imagebased.pptx",
+    "mode": "整页图片型",
+    "slides": 5,
+    "stats": {
+      "total_shapes": 5,
+      "avg_shapes_per_slide": 1.0,
+      "total_text_chars": 0,
+      "native_editable_pages": 0,
+      "full_image_pages": 5,
+      "mixed_pages": 0,
+      "palette_top": [],
+      "typefaces_top": [],
+      "font_sizes_top": [],
+      "chart_types": {},
+      "total_tables": 0,
+      "total_pictures": 5
+    }
+  },
+  "mode_changed": true,
+  "per_slide": [
+    {
+      "index": 1,
+      "baseline_shapes": 3,
+      "target_shapes": 1,
+      "baseline_text_chars": 35,
+      "target_text_chars": 0,
+      "baseline_types": {
+        "sp": 3
+      },
+      "target_types": {
+        "pic": 1
+      },
+      "baseline_title": "归安智服 · AI 数字人系统",
+      "target_title": "",
+      "text": {
+        "only_in_baseline": [
+          "归安智服·AI数字人系统",
+          "WebPPT原生可编辑版（示例基线）"
+        ],
+        "only_in_target": [],
+        "baseline_line_count": 2,
+        "target_line_count": 0,
+        "similarity": 0.0
+      }
+    },
+    {
+      "index": 2,
+      "baseline_shapes": 9,
+      "target_shapes": 1,
+      "baseline_text_chars": 46,
+      "target_text_chars": 0,
+      "baseline_types": {
+        "sp": 9
+      },
+      "target_types": {
+        "pic": 1
+      },
+      "baseline_title": "目录",
+      "target_title": "",
+      "text": {
+        "only_in_baseline": [
+          "目录",
+          "01业务定位与痛点",
+          "02产品全景与链路",
+          "03数据闭环与护栏",
+          "04交付节奏与指标"
+        ],
+        "only_in_target": [],
+        "baseline_line_count": 5,
+        "target_line_count": 0,
+        "similarity": 0.0
+      }
+    },
+    {
+      "index": 3,
+      "baseline_shapes": 13,
+      "target_shapes": 1,
+      "baseline_text_chars": 88,
+      "target_text_chars": 0,
+      "baseline_types": {
+        "sp": 13
+      },
+      "target_types": {
+        "pic": 1
+      },
+      "baseline_title": "四个现实痛点",
+      "target_title": "",
+      "text": {
+        "only_in_baseline": [
+          "四个现实痛点",
+          "话术断层",
+          "人工与AI交接处重复描述，信息衰减",
+          "响应不可控",
+          "情绪敏感场景缺少分级话术策略",
+          "数据断点"
+        ],
+        "only_in_target": [],
+        "baseline_line_count": 9,
+        "target_line_count": 0,
+        "similarity": 0.0
+      }
+    },
+    {
+      "index": 4,
+      "baseline_shapes": 13,
+      "target_shapes": 1,
+      "baseline_text_chars": 102,
+      "target_text_chars": 0,
+      "baseline_types": {
+        "sp": 13
+      },
+      "target_types": {
+        "pic": 1
+      },
+      "baseline_title": "人工数字人 vs AI 数字人",
+      "target_title": "",
+      "text": {
+        "only_in_baseline": [
+          "人工数字人vsAI数字人",
+          "人工数字人",
+          "·成本随服务量线性上升",
+          "·话术一致性依赖个人",
+          "·7×24需排班",
+          "·交付周期长"
+        ],
+        "only_in_target": [],
+        "baseline_line_count": 11,
+        "target_line_count": 0,
+        "similarity": 0.0
+      }
+    },
+    {
+      "index": 5,
+      "baseline_shapes": 2,
+      "target_shapes": 1,
+      "baseline_text_chars": 9,
+      "target_text_chars": 0,
+      "baseline_types": {
+        "sp": 1,
+        "table": 1
+      },
+      "target_types": {
+        "pic": 1
+      },
+      "baseline_title": "产品形态与价格口径",
+      "target_title": "",
+      "text": {
+        "only_in_baseline": [
+          "产品形态与价格口径"
+        ],
+        "only_in_target": [],
+        "baseline_line_count": 1,
+        "target_line_count": 0,
+        "similarity": 0.0
+      }
+    },
+    {
+      "index": 6,
+      "status": "only_in_baseline",
+      "title": "训练前后幻觉率对比"
+    },
+    {
+      "index": 7,
+      "status": "only_in_baseline",
+      "title": "团队分工"
+    },
+    {
+      "index": 8,
+      "status": "only_in_baseline",
+      "title": "谢谢 · 欢迎评审"
+    }
+  ],
+  "colors": {
+    "baseline_only": [
+      "#178C8C",
+      "#1F2A33",
+      "#6B747C",
+      "#F6F3EC"
+    ],
+    "target_only": [],
+    "shared": []
+  },
+  "fonts": {
+    "baseline_only": [
+      "Microsoft YaHei"
+    ],
+    "target_only": [],
+    "shared": []
+  },
+  "font_sizes": {
+    "baseline_only": [
+      15.0,
+      16.0,
+      18.0,
+      20.0,
+      22.0,
+      32.0,
+      40.0,
+      44.0
+    ],
+    "target_only": [],
+    "shared": []
+  },
+  "charts": {
+    "baseline": {
+      "barChart": 1
+    },
+    "target": {}
+  },
+  "tables": {
+    "baseline": 1,
+    "target": 0
+  },
+  "pictures": {
+    "baseline": 0,
+    "target": 5
+  },
+  "pages": {
+    "baseline": 8,
+    "target": 5,
+    "delta": -3
+  },
+  "theme_colors": {
+    "baseline": {
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#1F497D",
+      "lt2": "#EEECE1",
+      "accent1": "#4F81BD",
+      "accent2": "#C0504D",
+      "accent3": "#9BBB59",
+      "accent4": "#8064A2",
+      "accent5": "#4BACC6",
+      "accent6": "#F79646",
+      "hlink": "#0000FF",
+      "folHlink": "#800080"
+    },
+    "target": {
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#1F497D",
+      "lt2": "#EEECE1",
+      "accent1": "#4F81BD",
+      "accent2": "#C0504D",
+      "accent3": "#9BBB59",
+      "accent4": "#8064A2",
+      "accent5": "#4BACC6",
+      "accent6": "#F79646",
+      "hlink": "#0000FF",
+      "folHlink": "#800080"
+    }
+  },
+  "missing": [
+    {
+      "priority": "P0",
+      "item": "生产方式不同",
+      "detail": "基准为「原生可编辑型」，目标为「整页图片型」",
+      "impact": "目标的可编辑性/后续改稿成本与基准不在一个量级"
+    },
+    {
+      "priority": "P0",
+      "item": "缺少原生图表",
+      "detail": "基准含 barChart，目标无任何原生图表对象",
+      "impact": "图表为手绘形状或图片，数据不可编辑、无法换数"
+    },
+    {
+      "priority": "P1",
+      "item": "表格数量偏少",
+      "detail": "基准 1 个，目标 0 个",
+      "impact": "需要结构化呈现的对比/清单类内容表达力不足"
+    },
+    {
+      "priority": "P1",
+      "item": "页数不一致",
+      "detail": "基准 8 页，目标 5 页（差 -3）",
+      "impact": "信息颗粒度或叙事节奏与基准不同"
+    },
+    {
+      "priority": "P1",
+      "item": "内容缺口",
+      "detail": "20 处基准有、目标没有的文本块，例如 P1「归安智服·AI数字人系统」",
+      "impact": "叙事完整性弱于基准"
+    },
+    {
+      "priority": "P2",
+      "item": "配色体系不同",
+      "detail": "基准独有色 #178C8C, #1F2A33, #6B747C, #F6F3EC",
+      "impact": "视觉识别度与品牌一致性弱"
+    },
+    {
+      "priority": "P2",
+      "item": "字体不统一",
+      "detail": "基准独有 ['Microsoft YaHei']；目标独有 无",
+      "impact": "排版气质与基准不一致，跨机器渲染还可能错位"
+    },
+    {
+      "priority": "P2",
+      "item": "版式密度过低",
+      "detail": "目标平均 1.0 形状/页（基准 7.2）",
+      "impact": "单页信息量少，观感偏空"
+    },
+    {
+      "priority": "P2",
+      "item": "文字量明显偏少",
+      "detail": "基准 353 字，目标 0 字",
+      "impact": "论据密度不足，汇报时说服力弱"
+    }
+  ],
+  "suggestions": [
+    "**优先改原生构建**：当前是「整页图片型」，建议以 python-pptx / PptxGenJS 直接写形状、表格、图表，让交付物可编辑、可改数，而不是把整页渲染成图片再贴进去。",
+    "**补原生图表**：基准里有的 barChart，目标用形状手绘代替；改为原生 chart 对象后数据可直接替换。",
+    "**按优先级补齐**：生产方式不同、缺少原生图表、表格数量偏少、页数不一致、内容缺口。"
+  ]
+}
